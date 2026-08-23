@@ -1,0 +1,4 @@
+interface:
+  display_name: "CMS Debate Kit"
+  short_description: "발췌문 기반 토론 수업 자료 생성과 인용 검증"
+  default_prompt: "Use $cms-debate-kit to create and verify a complete debate kit using only the provided excerpt."
